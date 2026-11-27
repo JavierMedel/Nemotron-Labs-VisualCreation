@@ -1,11 +1,21 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/nvidia-logo-dark.png">
+    <img src="./assets/nvidia-logo-light.png" width="176" alt="NVIDIA">
+  </picture>
+  <br>
+  <sub>Independent reading guide</sub>
+</p>
+
 <h1 align="center">Nemotron-Labs-VisualCreation</h1>
 
 <p align="center"><strong>Pixel as Code for Agentic Visual Creation</strong></p>
 <p align="center">From generated images to editable webpages, charts, and slides.</p>
 
 <p align="center">
-  <a href="https://arxiv.org/pdf/2611.31358"><img src="https://img.shields.io/badge/READ%20THE%20PAPER-76B900?style=for-the-badge" alt="Read the paper (PDF)"></a>
-  <a href="https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"><img src="https://img.shields.io/badge/NVIDIA%20MODEL%20CARD-252525?style=for-the-badge" alt="NVIDIA model card on Hugging Face"></a>
+  <strong><a href="https://arxiv.org/pdf/2611.31358">Read the paper (PDF)</a></strong>
+  &nbsp;·&nbsp;
+  <strong><a href="https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B">NVIDIA model card</a></strong>
 </p>
 
 <p align="center">
@@ -43,4 +53,4 @@ The standalone coding comparison uses VisionCode-120B-A12B. The aggregate gives 
 
 ---
 
-An independent reading guide to NVIDIA’s research by Guo Chen and colleagues. [Paper and full author list on arXiv](https://arxiv.org/abs/2611.31358)
+Research by Guo Chen and colleagues. [Paper and full author list on arXiv](https://arxiv.org/abs/2611.31358) · [NVIDIA logo source](https://nvidianews.nvidia.com/multimedia/corporate/nvidia-logos)
